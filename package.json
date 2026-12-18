@@ -33,7 +33,7 @@
     "globals": "^17.15.0",
     "rollup": "^4.71.0",
     "typescript": "^7.0.2",
-    "typescript-eslint": "^8.75.0",
+    "typescript-eslint": "^8.76.0",
     "vite": "^8.4.3"
   }
 }
